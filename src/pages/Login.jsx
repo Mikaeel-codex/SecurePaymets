@@ -2,7 +2,7 @@ import { useState } from "react";
 import { loginUser } from "../lib/auth.js";
 import { emailSchema, passwordSchema } from "../lib/validators.js";
 import { useNavigate } from "react-router-dom";
-import LetterGlitch from "../components/LetterGlitch";
+import LetterGlitch from "../Components/LetterGlitch";
 
 export default function Login() {
   const nav = useNavigate();
